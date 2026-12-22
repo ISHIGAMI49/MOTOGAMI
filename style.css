@@ -2237,3 +2237,47 @@ footer .copyright {
         min-height: 45vh;
     }
 }
+
+@media (max-width: 600px) {
+    .navbar {
+        position: static;
+        flex-direction: column;
+        align-items: stretch;
+        overflow: visible;
+        padding: 10px 15px;
+
+    }
+
+    .navbar .logo {
+        margin: 0 auto 8px;
+
+    }
+
+    .navbar nav {
+        flex: none;
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 14px;
+
+    }
+
+    .navbar nav a {
+        height: auto;
+        min-height: 36px;
+        font-size: 11px;
+        letter-spacing: 0.7px;
+
+    }
+
+    .page-hero h1 {
+        font-size: clamp(28px, 8vw, 48px);
+
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 10vw, 60px);
+
+    }
+}
